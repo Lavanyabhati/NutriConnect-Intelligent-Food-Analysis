@@ -1,0 +1,19 @@
+{
+  "profile": {
+    "name": "Navya ",
+    "age": 20,
+    "gender": "Female",
+    "allergies": [
+      "fish"
+    ],
+    "diet": "Vegetarian",
+    "activity_level": "Low",
+    "goal": "Maintain weight",
+    "daily_calorie_goal": 2000,
+    "medical_conditions": [
+      "Diabetes"
+    ],
+    "medications": []
+  },
+  "saved_at": "2025-11-25T15:17:19.811604"
+}

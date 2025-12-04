@@ -1,0 +1,26 @@
+credentials:
+  usernames:
+    admin:
+      email: admin@nutriconnect.com
+      logged_in: false
+      name: Admin User
+      password: admin123
+    lavanya:
+      email: user1@nutriconnect.com
+      logged_in: false
+      name: Lavanya Bhati
+      password: password1
+    navya:
+      email: user2@nutriconnect.com
+      logged_in: false
+      name: Navya Thakur
+      password: password2
+
+cookie:
+  expiry_days: 1
+  key: nutriconnect_auth_key_12345
+  name: nutriconnect_auth_cookie
+
+pre-authorized:
+  emails:
+  - admin@nutriconnect.com

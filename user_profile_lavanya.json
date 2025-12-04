@@ -1,0 +1,17 @@
+{
+  "profile": {
+    "name": "Navya Thakur",
+    "age": 20,
+    "gender": "Prefer not to say",
+    "allergies": [
+      "peanuts"
+    ],
+    "diet": "No restriction",
+    "activity_level": "Moderate",
+    "goal": "Maintain weight",
+    "daily_calorie_goal": 2000,
+    "medical_conditions": [],
+    "medications": []
+  },
+  "saved_at": "2025-11-26T06:00:32.931560"
+}
